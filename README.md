@@ -44,7 +44,7 @@ Each experiment is organised in its own folder under `LAB/`. Depending on the ta
 | 1 | Notes App | [Unit 1 overview](./theory%20assignment/Unit%201/README.md) | [Unit 1 files](./theory%20assignment/Unit%201/) |
 | 2 | PostgreSQL JSONB and MongoDB comparison | [Unit 2 overview](./theory%20assignment/Unit%202/README.md) | [Unit 2 files](./theory%20assignment/Unit%202/) |
 | 3 | Frameworks, middleware, APIs, testing, security and caching | [Unit 3 overview](./theory%20assignment/Unit%203/README.md) | [Related lab work](./LAB/) |
-| 4 | Deployment, Docker, monitoring, scaling and CI/CD | [Unit 4 overview](./theory%20assignment/Unit%204/README.md) | [EXP-16 PBL](./LAB/EXP-16/README.md) |
+| 4 | Deployment, Docker, monitoring, scaling and CI/CD | [Unit 4 overview](./theory%20assignment/Unit%204/README.md) | [PBL Assignment](https://github.com/DivyanshPanwar47/Backend-PBL-CMS-Docker) |
 | 5 | Microservices service discovery presentation | [Unit 5 overview](./theory%20assignment/Unit%205/README.md) | [Presentation files](./theory%20assignment/Unit%205/Assignment%203%20-%20Microservices%20Service%20Discovery/) |
 
 ## Lab Experiments
@@ -63,7 +63,6 @@ Each experiment is organised in its own folder under `LAB/`. Depending on the ta
 | 13B | MongoDB registration and Todo application | Protected Todo REST API, CRUD and user ownership | [README](./LAB/EXP-13B/README.md) | [Server](./LAB/EXP-13B/server.js) |
 | 14 | PostgreSQL and MongoDB student data comparison | SQL CRUD, MongoDB CRUD and PostgreSQL JSONB | [README](./LAB/EXP-14/README.md) | Documentation |
 | 15 | Django Todo application | SQLite CRUD, Admin, template inheritance and static files | [README](./LAB/EXP-15/README.md) | Documentation |
-| 16 | Containerized CMS deployment PBL | Docker, Compose, route automation and GitHub Actions CI/CD | [README](./LAB/EXP-16/README.md) | [CMS deployment](./LAB/EXP-16/) |
 
 ## Repository Structure
 

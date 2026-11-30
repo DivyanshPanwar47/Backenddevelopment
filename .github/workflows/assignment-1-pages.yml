@@ -66,7 +66,6 @@ jobs:
           cp "LAB/EXP-13B/README.md" "_site/_reports/exp-13b.md"
           cp "LAB/EXP-14/README.md" "_site/_reports/exp-14.md"
           cp "LAB/EXP-15/README.md" "_site/_reports/exp-15.md"
-          cp "LAB/EXP-16/README.md" "_site/_reports/exp-16.md"
 
       - name: Upload Pages site
         uses: actions/upload-pages-artifact@v3
